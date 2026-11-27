@@ -1,0 +1,7 @@
+kind,sourceId,fileName,parentObject,parentId,textStatus,characters,sensitiveLevel,sensitiveFound,category,summary,containsPersonalData,aiModel,error
+file,068S4,Claim intake notes.txt,Case,500000000000002AAA,extracted,71,high,CARD×1; MRN×1,Medical or Health Record,Claim intake notes referencing a patient record and a stored payment card.,yes,demo model,
+file,068S6,Company logo.png,Account,001000000000001AAA,unsupported,0,none,,,,,,
+file,068S3,Customer email - billing question.eml,Case,500000000000001AAA,extracted,110,medium,EMAIL×1; PHONE×1,Correspondence,Customer email asking for a call back about an invoice.,yes,demo model,
+file,068S1,Loan Application - Example Borrower.txt,Loan__c,a0B000000000001AAA,extracted,128,high,SSN×1; ROUTING×1; ACCOUNT×1; DOB×1,Loan or Credit Document,Commercial loan application with applicant identity and banking details.,yes,demo model,
+file,068S2,Master Services Agreement.docx,Account,001000000000001AAA,extracted,105,none,,Contract or Agreement,Three-year services agreement between two companies with quarterly invoicing.,no,demo model,
+file,068S5,Q3 Pricing Proposal.html,Opportunity,006000000000001AAA,extracted,69,none,,Quote or Proposal,Enterprise pricing proposal with a multi-year discount.,no,demo model,

@@ -1,0 +1,7 @@
+kind,sourceId,contentDocumentId,versionNumber,reasonForChange,isLatest,title,fileName,sizeBytes,md5,localPath,parentId,parentObject,createdDate,lastModifiedDate,isPrivate,status,error
+file,068S1,069S1,1,,true,Loan Application - Example Borrower,Loan Application - Example Borrower.txt,0,068S1,files/Loan__c/a0B000000000001AAA/Loan Application - Example Borrower__069S1.txt,a0B000000000001AAA,Loan__c,,,false,exported,
+file,068S2,069S2,1,,true,Master Services Agreement,Master Services Agreement.docx,0,068S2,files/Account/001000000000001AAA/Master Services Agreement__069S2.docx,001000000000001AAA,Account,,,false,exported,
+file,068S3,069S3,1,,true,Customer email - billing question,Customer email - billing question.eml,0,068S3,files/Case/500000000000001AAA/Customer email - billing question__069S3.eml,500000000000001AAA,Case,,,false,exported,
+file,068S4,069S4,1,,true,Claim intake notes,Claim intake notes.txt,0,068S4,files/Case/500000000000002AAA/Claim intake notes__069S4.txt,500000000000002AAA,Case,,,false,exported,
+file,068S5,069S5,1,,true,Q3 Pricing Proposal,Q3 Pricing Proposal.html,0,068S5,files/Opportunity/006000000000001AAA/Q3 Pricing Proposal__069S5.html,006000000000001AAA,Opportunity,,,false,exported,
+file,068S6,069S6,1,,true,Company logo,Company logo.png,0,068S6,files/Account/001000000000001AAA/Company logo__069S6.png,001000000000001AAA,Account,,,false,exported,

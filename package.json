@@ -1,0 +1,62 @@
+{
+  "name": "sf-filelift-ai",
+  "version": "0.1.0",
+  "description": "Salesforce CLI plugin to export, analyze and migrate Salesforce Files, Attachments and Notes with their record links intact: checksum-verified, resumable, with AI document classification, sensitive data detection and a RAG-ready corpus.",
+  "author": "Pavan Koppula",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "oclif.manifest.json"
+  ],
+  "keywords": [
+    "salesforce",
+    "sf-plugin",
+    "sfdx-plugin",
+    "files",
+    "contentversion",
+    "attachments",
+    "data-migration",
+    "backup",
+    "ai",
+    "rag",
+    "pii",
+    "document-classification",
+    "agentforce"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsx --test test/*.test.ts",
+    "clean": "rm -rf lib"
+  },
+  "dependencies": {
+    "@oclif/core": "^4",
+    "@salesforce/core": "^8",
+    "@salesforce/sf-plugins-core": "^12",
+    "fflate": "^0.8.3",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "oclif": {
+    "commands": "./lib/commands",
+    "bin": "sf",
+    "topicSeparator": " ",
+    "topics": {
+      "filelift": {
+        "description": "Export and migrate Salesforce Files, Attachments and Notes."
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pavankoppula25/sf-filelift-ai.git"
+  }
+}

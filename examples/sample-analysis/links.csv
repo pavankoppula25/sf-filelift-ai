@@ -1,0 +1,7 @@
+contentDocumentId,linkedEntityId,linkedObject,shareType,visibility
+069S1,a0B000000000001AAA,Loan__c,V,AllUsers
+069S2,001000000000001AAA,Account,V,AllUsers
+069S3,500000000000001AAA,Case,V,AllUsers
+069S4,500000000000002AAA,Case,V,AllUsers
+069S5,006000000000001AAA,Opportunity,V,AllUsers
+069S6,001000000000001AAA,Account,V,AllUsers

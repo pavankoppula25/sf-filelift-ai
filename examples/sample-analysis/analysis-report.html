@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FileLift AI document analysis</title>
+<style>
+  :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --hi:#b91c1c; --md:#a16207; --ai:#6d28d9; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(135deg,#0c4a6e,#312e81); color:#fff; padding:26px 0 80px; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+  .brand { font-weight:700; font-size:18px; } .brand small { font-weight:500; opacity:.75; margin-left:8px; }
+  .meta { opacity:.85; font-size:14px; margin-top:8px; }
+  .banner { display:inline-block; margin-top:10px; padding:3px 10px; border-radius:999px; background:rgba(250,204,21,.18); color:#fde68a; font-size:12.5px; font-weight:600; }
+  main { margin-top:-56px; padding-bottom:40px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 8px 24px rgba(15,23,42,.06); }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
+  .tile { padding:16px 18px; } .tile b { display:block; font-size:28px; } .tile span { color:var(--muted); font-size:13px; }
+  .tile.hi b { color:var(--hi); } .tile.md b { color:var(--md); } .tile.ai b { color:var(--ai); }
+  h2 { font-size:17px; margin:28px 0 10px; }
+  .bars { padding:16px 20px; } .bar { display:grid; grid-template-columns:220px 1fr 40px; gap:12px; align-items:center; margin:6px 0; font-size:14px; }
+  .bar i { display:block; height:10px; border-radius:99px; background:linear-gradient(90deg,#8b5cf6,#22d3ee); }
+  table { width:100%; border-collapse:collapse; } td, th { text-align:left; padding:10px 16px; border-bottom:1px solid var(--line); vertical-align:top; font-size:14px; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); background:#f8fafc; }
+  .fn { font-weight:600; } .sub { color:var(--muted); font-size:13px; } .sum { margin-top:4px; color:#334155; }
+  .cat { background:#ede9fe; color:var(--ai); padding:2px 8px; border-radius:6px; font-size:12.5px; font-weight:600; }
+  .lvl { padding:2px 8px; border-radius:6px; font-size:12px; font-weight:700; text-transform:uppercase; color:#fff; }
+  .lvl-high { background:var(--hi); } .lvl-medium { background:var(--md); }
+  .err { color:var(--hi); font-size:12.5px; margin-top:4px; }
+  .note { color:var(--muted); font-size:13px; margin-top:10px; }
+</style></head>
+<body>
+<header><div class="wrap">
+  <div class="brand">FileLift AI <small>Document analysis</small></div>
+  <div class="meta">Generated 2026-11-27 03:36 UTC · Sensitive data detected locally · Classified with demo model (redacted text only)</div>
+  <span class="banner">Sample data · invented demo documents and a stand-in model, for illustration</span>
+</div></header>
+<main class="wrap">
+  <div class="tiles">
+    <div class="card tile "><b>6</b><span>Items analyzed</span></div>
+    <div class="card tile "><b>5</b><span>Text extracted</span></div>
+    <div class="card tile hi"><b>2</b><span>High-sensitivity documents</span></div>
+    <div class="card tile md"><b>1</b><span>Contain contact details or dates of birth</span></div>
+    <div class="card tile ai"><b>5</b><span>Document categories</span></div>
+    <div class="card tile ai"><b>5</b><span>RAG chunks written</span></div>
+  </div>
+  <h2>Documents by category</h2><div class="card bars"><div class="bar"><span>Medical or Health Record</span><i style="width:100%"></i><b>1</b></div><div class="bar"><span>Correspondence</span><i style="width:100%"></i><b>1</b></div><div class="bar"><span>Loan or Credit Document</span><i style="width:100%"></i><b>1</b></div><div class="bar"><span>Contract or Agreement</span><i style="width:100%"></i><b>1</b></div><div class="bar"><span>Quote or Proposal</span><i style="width:100%"></i><b>1</b></div></div>
+  <h2>Documents with sensitive data</h2>
+  <div class="card"><table><thead><tr><th>Document</th><th>Category</th><th>Sensitive data</th><th>Text</th></tr></thead><tbody><tr>
+        <td><div class="fn">Claim intake notes.txt</div><div class="sub">Case · 500000000000002AAA</div></td>
+        <td><span class="cat">Medical or Health Record</span><div class="sum">Claim intake notes referencing a patient record and a stored payment card.</div></td>
+        <td><span class="lvl lvl-high">high</span> <span class="sub">CARD×1; MRN×1</span></td>
+        <td class="sub">71 chars</td>
+      </tr><tr>
+        <td><div class="fn">Loan Application - Example Borrower.txt</div><div class="sub">Loan__c · a0B000000000001AAA</div></td>
+        <td><span class="cat">Loan or Credit Document</span><div class="sum">Commercial loan application with applicant identity and banking details.</div></td>
+        <td><span class="lvl lvl-high">high</span> <span class="sub">SSN×1; ROUTING×1; ACCOUNT×1; DOB×1</span></td>
+        <td class="sub">128 chars</td>
+      </tr><tr>
+        <td><div class="fn">Customer email - billing question.eml</div><div class="sub">Case · 500000000000001AAA</div></td>
+        <td><span class="cat">Correspondence</span><div class="sum">Customer email asking for a call back about an invoice.</div></td>
+        <td><span class="lvl lvl-medium">medium</span> <span class="sub">EMAIL×1; PHONE×1</span></td>
+        <td class="sub">110 chars</td>
+      </tr></tbody></table></div>
+  <h2>All documents</h2>
+  <div class="card"><table><thead><tr><th>Document</th><th>Category</th><th>Sensitive data</th><th>Text</th></tr></thead><tbody><tr>
+        <td><div class="fn">Claim intake notes.txt</div><div class="sub">Case · 500000000000002AAA</div></td>
+        <td><span class="cat">Medical or Health Record</span><div class="sum">Claim intake notes referencing a patient record and a stored payment card.</div></td>
+        <td><span class="lvl lvl-high">high</span> <span class="sub">CARD×1; MRN×1</span></td>
+        <td class="sub">71 chars</td>
+      </tr><tr>
+        <td><div class="fn">Company logo.png</div><div class="sub">Account · 001000000000001AAA</div></td>
+        <td><span class="sub">—</span></td>
+        <td><span class="sub">None found</span></td>
+        <td class="sub">unsupported</td>
+      </tr><tr>
+        <td><div class="fn">Customer email - billing question.eml</div><div class="sub">Case · 500000000000001AAA</div></td>
+        <td><span class="cat">Correspondence</span><div class="sum">Customer email asking for a call back about an invoice.</div></td>
+        <td><span class="lvl lvl-medium">medium</span> <span class="sub">EMAIL×1; PHONE×1</span></td>
+        <td class="sub">110 chars</td>
+      </tr><tr>
+        <td><div class="fn">Loan Application - Example Borrower.txt</div><div class="sub">Loan__c · a0B000000000001AAA</div></td>
+        <td><span class="cat">Loan or Credit Document</span><div class="sum">Commercial loan application with applicant identity and banking details.</div></td>
+        <td><span class="lvl lvl-high">high</span> <span class="sub">SSN×1; ROUTING×1; ACCOUNT×1; DOB×1</span></td>
+        <td class="sub">128 chars</td>
+      </tr><tr>
+        <td><div class="fn">Master Services Agreement.docx</div><div class="sub">Account · 001000000000001AAA</div></td>
+        <td><span class="cat">Contract or Agreement</span><div class="sum">Three-year services agreement between two companies with quarterly invoicing.</div></td>
+        <td><span class="sub">None found</span></td>
+        <td class="sub">105 chars</td>
+      </tr><tr>
+        <td><div class="fn">Q3 Pricing Proposal.html</div><div class="sub">Opportunity · 006000000000001AAA</div></td>
+        <td><span class="cat">Quote or Proposal</span><div class="sum">Enterprise pricing proposal with a multi-year discount.</div></td>
+        <td><span class="sub">None found</span></td>
+        <td class="sub">69 chars</td>
+      </tr></tbody></table></div>
+  <p class="note">Values are never shown. Counts come from local pattern checks with validation (Luhn, ABA and IBAN checksums), and only redacted text is sent to the AI model. Review findings before relying on them; automated detection can miss or over-flag data.</p>
+</main>
+</body></html>
